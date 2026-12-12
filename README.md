@@ -1,15 +1,15 @@
 <!-- PERFIL GITHUB | Bryan Campagnole | github.com/bryancampagnole -->
 
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0B1120,55:12345A,100:F97316&text=Bryan%20Campagnole&fontColor=FFFFFF&fontSize=47&fontAlignY=37&desc=Developer%20%7C%20SaaS%20Builder%20%7C%20Technology%20Enthusiast&descColor=E2E8F0&descSize=16&descAlignY=58&animation=fadeIn" alt="Bryan Campagnole — Developer e SaaS Builder" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0B1120,55:12345A,100:F97316&text=Bryan%20Campagnole&fontColor=FFFFFF&fontSize=47&fontAlignY=37&desc=Full%20Stack%20Developer%20%7C%20SaaS%20Builder%20%7C%20Prediax&descColor=E2E8F0&descSize=16&descAlignY=58&animation=fadeIn" alt="Bryan Campagnole — Developer e SaaS Builder" />
 
   <a href="https://github.com/bryancampagnole">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=F97316&center=true&vCenter=true&repeat=true&width=780&height=58&lines=Transformando+ideias+em+produtos+digitais;Full+Stack+%7C+APIs+%7C+SaaS+%7C+Automa%C3%A7%C3%A3o;Mais+do+que+c%C3%B3digo%3A+solu%C3%A7%C3%B5es+reais" alt="Texto animado sobre desenvolvimento de software" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=F97316&center=true&vCenter=true&repeat=true&width=780&height=58&lines=Transformando+ideias+em+produtos+digitais;SaaS+%7C+Next.js+%7C+APIs+%7C+Automa%C3%A7%C3%A3o;Condoxx+OS+%C2%B7+Credoar+%C2%B7+Pacta+Connect+%C2%B7+JobProfit;Mais+do+que+c%C3%B3digo%3A+solu%C3%A7%C3%B5es+reais" alt="Texto animado sobre desenvolvimento de software" />
   </a>
 
   <p>
     <a href="https://github.com/bryancampagnole?tab=followers"><img src="https://img.shields.io/github/followers/bryancampagnole?label=Followers&style=for-the-badge&logo=github&logoColor=white&labelColor=111827&color=F97316" alt="Seguidores no GitHub" /></a>
-    <a href="https://condoxx.com.br"><img src="https://img.shields.io/badge/Projeto-Condoxx%20OS-F97316?style=for-the-badge&labelColor=111827&logo=vercel&logoColor=white" alt="Conheça o Condoxx OS" /></a>
+    <a href="#-projetos-em-destaque"><img src="https://img.shields.io/badge/Projetos-SaaS%20%26%20Web-F97316?style=for-the-badge&labelColor=111827&logo=vercel&logoColor=white" alt="Veja meus projetos" /></a>
     <img src="https://komarev.com/ghpvc/?username=bryancampagnole&style=for-the-badge&color=F97316&label=VISITAS&labelColor=111827" alt="Visitas ao perfil" />
   </p>
 
@@ -24,17 +24,75 @@
 const bryan = {
   nome: "Bryan Campagnole",
   localizacao: "Campinas, Brasil 🇧🇷",
-  interesses: ["Full Stack", "SaaS", "Automação", "Arquitetura de Software"],
-  construindo: "Condoxx OS",
+  papel: "Full Stack Developer & SaaS Builder",
+  ecossistema: "Prediax",
+  construindo: ["Condoxx OS", "Credoar", "Pacta Connect", "JobProfit ExtraPay"],
+  interesses: ["SaaS B2B", "Multi-tenant", "Automação", "Arquitetura de Software"],
   objetivo: "Transformar problemas reais em software que funciona."
 };
 ```
 
-Gosto de criar **produtos completos**, do banco de dados à experiência de quem usa. Meu foco está em **aplicações web, APIs, automações e plataformas SaaS**, com atenção a escalabilidade, segurança e usabilidade.
+Gosto de criar **produtos completos**, do banco de dados à experiência de quem usa. Hoje construo várias plataformas SaaS no ecossistema **Prediax** e para clientes, sempre com foco em **escalabilidade, segurança e usabilidade**.
 
-- 🚀 Construindo o **[Condoxx OS](https://condoxx.com.br)**, uma plataforma de gestão condominial no ecossistema **Prediax**.
-- 🧠 Interesses: arquitetura multi-tenant, integrações, produtos B2B e experiência do usuário.
-- 🛠️ Gosto de conectar **tecnologia + produto + negócio**.
+- 🏗️ Do zero à produção: modelagem de dados, autenticação, permissões, painéis e deploy.
+- 🔐 Arquitetura **multi-tenant**, controle de acesso por papéis e trilhas de auditoria.
+- 📱 Interfaces responsivas, PWAs e experiências pensadas para quem usa no dia a dia.
+- 🤝 Gosto de conectar **tecnologia + produto + negócio**.
+
+### 🚀 Projetos em destaque
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏢 Condoxx OS</h3>
+      <p>Plataforma SaaS de gestão condominial: administração, financeiro, moradores, equipes, portaria e integrações.</p>
+      <p><sub><strong>Stack:</strong> TypeScript · React · NestJS · PostgreSQL · Prisma</sub></p>
+      <a href="https://condoxx.com.br"><strong>🌐 Conhecer o projeto →</strong></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>💚 Credoar</h3>
+      <p>Inteligência fiscal para o terceiro setor: ajuda entidades sem fins lucrativos a ampliar a arrecadação com a Nota Fiscal Paulista.</p>
+      <p><sub><strong>Stack:</strong> Next.js · Turborepo · Prisma · Neon · Better Auth</sub></p>
+      <a href="https://github.com/bryancampagnole/credoar"><strong>📂 Ver repositório →</strong></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧱 Pacta Connect</h3>
+      <p>Plataforma de acompanhamento administrativo e financeiro de obras e reformas, com painel interno e portal do cliente.</p>
+      <p><sub><strong>Stack:</strong> Next.js · React Query · Prisma · PostgreSQL · Better Auth</sub></p>
+      <a href="https://github.com/bryancampagnole/pacta-connect"><strong>📂 Ver repositório →</strong></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📈 JobProfit ExtraPay</h3>
+      <p>Controle de margem de projetos: orçamento base, custos reais, horas, aditivos com aprovação do cliente e app de campo offline.</p>
+      <p><sub><strong>Stack:</strong> Next.js · Prisma · Neon · PWA · Better Auth</sub></p>
+      <a href="https://github.com/bryancampagnole/jobprofit-extrapay"><strong>📂 Ver repositório →</strong></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📊 Prediax Gestão</h3>
+      <p>Painel de gestão interna da Prediax, com autenticação, área protegida, relatórios e notificações.</p>
+      <p><sub><strong>Stack:</strong> Next.js · Prisma · PostgreSQL · Better Auth</sub></p>
+      <a href="https://github.com/bryancampagnole/prediax-gestao"><strong>📂 Ver repositório →</strong></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌐 Sites para clientes</h3>
+      <p>Landing pages e sites institucionais rápidos e responsivos.</p>
+      <p>
+        <a href="https://consultora-omoda-jaecoo.vercel.app">Consultora Omoda Jaecoo</a> ·
+        <a href="https://flaviocreat.vercel.app">Flavio Creat</a> ·
+        <a href="https://site-new-pack.vercel.app">New Pack</a> ·
+        <a href="https://site-prediax.vercel.app">Prediax</a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+  <a href="https://github.com/bryancampagnole?tab=repositories"><img src="https://img.shields.io/badge/Ver%20todos%20os%20reposit%C3%B3rios-111827?style=for-the-badge&logo=github&logoColor=white" alt="Ver todos os repositórios" /></a>
+</div>
 
 ### ⚡ Minha stack
 
@@ -42,36 +100,17 @@ Gosto de criar **produtos completos**, do banco de dados à experiência de quem
 
 **Frontend & Mobile**
 
-<img src="https://skillicons.dev/icons?i=ts,js,react,html,css,tailwind,expo&theme=dark" alt="TypeScript, JavaScript, React, HTML, CSS, Tailwind e Expo" />
+<img src="https://skillicons.dev/icons?i=ts,js,nextjs,react,html,css,tailwind,expo&theme=dark" alt="TypeScript, JavaScript, Next.js, React, HTML, CSS, Tailwind e Expo" />
 
 **Backend & Dados**
 
-<img src="https://skillicons.dev/icons?i=nodejs,nestjs,postgres,prisma&theme=dark" alt="Node.js, NestJS, PostgreSQL e Prisma" />
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,postgres,prisma,mongodb&theme=dark" alt="Node.js, NestJS, Express, PostgreSQL, Prisma e MongoDB" />
 
 **Ferramentas & Infra**
 
-<img src="https://skillicons.dev/icons?i=docker,git,github,githubactions,vercel,vscode&theme=dark" alt="Docker, Git, GitHub, GitHub Actions, Vercel e VS Code" />
+<img src="https://skillicons.dev/icons?i=docker,git,github,githubactions,vercel,pnpm,vscode&theme=dark" alt="Docker, Git, GitHub, GitHub Actions, Vercel, pnpm e VS Code" />
 
 </div>
-
-### 🚀 O que estou construindo
-
-<table>
-  <tr>
-    <td width="65%" valign="top">
-      <h3>🏢 Condoxx OS</h3>
-      <p>Uma plataforma SaaS para administração e operação de condomínios, com módulos de gestão, financeiro, moradores, equipes, portaria e integrações.</p>
-      <p><strong>Stack:</strong> TypeScript · React · NestJS · PostgreSQL · Prisma</p>
-      <a href="https://condoxx.com.br"><strong>🌐 Conhecer o projeto →</strong></a>
-    </td>
-    <td width="35%" align="center" valign="middle">
-      <a href="https://condoxx.com.br">
-        <img src="https://img.shields.io/badge/CONDOXX-OS-0F2747?style=for-the-badge&labelColor=0F2747&color=F97316" alt="Condoxx OS" />
-      </a>
-      <p><sub>SaaS · Produto · Engenharia</sub></p>
-    </td>
-  </tr>
-</table>
 
 ### 📊 GitHub em números
 
