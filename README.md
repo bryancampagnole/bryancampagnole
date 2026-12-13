@@ -53,7 +53,7 @@ Gosto de criar **produtos completos**, do banco de dados à experiência de quem
       <h3>💚 Credoar</h3>
       <p>Inteligência fiscal para o terceiro setor: ajuda entidades sem fins lucrativos a ampliar a arrecadação com a Nota Fiscal Paulista.</p>
       <p><sub><strong>Stack:</strong> Next.js · Turborepo · Prisma · Neon · Better Auth</sub></p>
-      <a href="https://github.com/bryancampagnole/credoar"><strong>📂 Ver repositório →</strong></a>
+      <sub>🔒 Projeto privado</sub>
     </td>
   </tr>
   <tr>
@@ -61,13 +61,13 @@ Gosto de criar **produtos completos**, do banco de dados à experiência de quem
       <h3>🧱 Pacta Connect</h3>
       <p>Plataforma de acompanhamento administrativo e financeiro de obras e reformas, com painel interno e portal do cliente.</p>
       <p><sub><strong>Stack:</strong> Next.js · React Query · Prisma · PostgreSQL · Better Auth</sub></p>
-      <a href="https://github.com/bryancampagnole/pacta-connect"><strong>📂 Ver repositório →</strong></a>
+      <sub>🔒 Projeto privado</sub>
     </td>
     <td width="50%" valign="top">
       <h3>📈 JobProfit ExtraPay</h3>
       <p>Controle de margem de projetos: orçamento base, custos reais, horas, aditivos com aprovação do cliente e app de campo offline.</p>
       <p><sub><strong>Stack:</strong> Next.js · Prisma · Neon · PWA · Better Auth</sub></p>
-      <a href="https://github.com/bryancampagnole/jobprofit-extrapay"><strong>📂 Ver repositório →</strong></a>
+      <sub>🔒 Projeto privado</sub>
     </td>
   </tr>
   <tr>
@@ -75,7 +75,7 @@ Gosto de criar **produtos completos**, do banco de dados à experiência de quem
       <h3>📊 Prediax Gestão</h3>
       <p>Painel de gestão interna da Prediax, com autenticação, área protegida, relatórios e notificações.</p>
       <p><sub><strong>Stack:</strong> Next.js · Prisma · PostgreSQL · Better Auth</sub></p>
-      <a href="https://github.com/bryancampagnole/prediax-gestao"><strong>📂 Ver repositório →</strong></a>
+      <sub>🔒 Projeto privado</sub>
     </td>
     <td width="50%" valign="top">
       <h3>🌐 Sites para clientes</h3>
@@ -114,13 +114,11 @@ Gosto de criar **produtos completos**, do banco de dados à experiência de quem
 
 ### 📊 GitHub em números
 
+<p align="center"><sub>A maior parte do meu trabalho fica em repositórios privados. Estas métricas incluem tudo, geradas diariamente por GitHub Actions.</sub></p>
+
 <div align="center">
-  <a href="https://github.com/bryancampagnole">
-    <img height="175" src="https://github-stats-extended.vercel.app/api?username=bryancampagnole&show_icons=true&hide_border=true&bg_color=0D1117&title_color=F97316&text_color=CBD5E1&icon_color=FB923C&rank_icon=github" alt="Estatísticas públicas do GitHub de Bryan Campagnole" />
-  </a>
-  <a href="https://github.com/bryancampagnole?tab=repositories">
-    <img height="175" src="https://github-stats-extended.vercel.app/api/top-langs/?username=bryancampagnole&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=F97316&text_color=CBD5E1" alt="Linguagens mais usadas nos repositórios públicos" />
-  </a>
+  <img width="49%" src="https://raw.githubusercontent.com/bryancampagnole/bryancampagnole/metrics/metrics.base.svg" alt="Resumo das métricas do GitHub, incluindo repositórios privados" />
+  <img width="49%" src="https://raw.githubusercontent.com/bryancampagnole/bryancampagnole/metrics/metrics.languages.svg" alt="Linguagens mais usadas, incluindo repositórios privados" />
 </div>
 
 <div align="center">
