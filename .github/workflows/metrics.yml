@@ -1,0 +1,48 @@
+name: 📊 Atualizar métricas (inclui repositórios privados)
+
+on:
+  schedule:
+    # Executa diariamente (UTC).
+    - cron: "41 6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/metrics.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  metrics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      # Resumo: contribuições, repositórios, PRs, issues (conta privados graças ao token com escopo "repo")
+      - name: Gerar resumo
+        uses: lowlighter/metrics@latest
+        with:
+          filename: metrics.base.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          committer_branch: metrics
+          base: header, repositories
+          repositories_affiliations: owner
+          config_timezone: America/Sao_Paulo
+          config_display: large
+
+      # Linguagens mais usadas, somando repositórios públicos e privados (só mostra linguagens, nunca nomes de repositórios)
+      - name: Gerar linguagens
+        uses: lowlighter/metrics@latest
+        with:
+          filename: metrics.languages.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          committer_branch: metrics
+          base: ""
+          repositories_affiliations: owner
+          plugin_languages: yes
+          plugin_languages_ignored: html, css, batchfile, plpgsql
+          plugin_languages_details: percentage
+          plugin_languages_limit: 8
+          plugin_languages_threshold: 1%
+          config_timezone: America/Sao_Paulo
+          config_display: large
