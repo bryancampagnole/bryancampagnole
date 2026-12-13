@@ -9,6 +9,7 @@ on:
     branches: [main]
     paths:
       - ".github/workflows/metrics.yml"
+      - ".github/scripts/stats.py"
 
 permissions:
   contents: write
@@ -16,33 +17,23 @@ permissions:
 jobs:
   metrics:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 10
     steps:
-      # Resumo: contribuições, repositórios, PRs, issues (conta privados graças ao token com escopo "repo")
-      - name: Gerar resumo
-        uses: lowlighter/metrics@latest
-        with:
-          filename: metrics.base.svg
-          token: ${{ secrets.METRICS_TOKEN }}
-          committer_branch: metrics
-          base: header, repositories
-          repositories_affiliations: owner
-          config_timezone: America/Sao_Paulo
-          config_display: large
+      - uses: actions/checkout@v4
 
-      # Linguagens mais usadas, somando repositórios públicos e privados (só mostra linguagens, nunca nomes de repositórios)
-      - name: Gerar linguagens
-        uses: lowlighter/metrics@latest
+      # Cards no estilo do perfil, somando repositórios públicos e privados.
+      # Só números e linguagens entram nos SVGs, nunca nomes de repositórios.
+      - name: Gerar cards
+        run: python3 .github/scripts/stats.py dist
+        env:
+          GH_TOKEN: ${{ secrets.METRICS_TOKEN }}
+
+      - name: Publicar SVGs na branch metrics
+        uses: crazy-max/ghaction-github-pages@v5
         with:
-          filename: metrics.languages.svg
-          token: ${{ secrets.METRICS_TOKEN }}
-          committer_branch: metrics
-          base: ""
-          repositories_affiliations: owner
-          plugin_languages: yes
-          plugin_languages_ignored: html, css, batchfile, plpgsql
-          plugin_languages_details: percentage
-          plugin_languages_limit: 8
-          plugin_languages_threshold: 1%
-          config_timezone: America/Sao_Paulo
-          config_display: large
+          target_branch: metrics
+          build_dir: dist
+          jekyll: false
+          commit_message: "chore: atualizar métricas [skip ci]"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
