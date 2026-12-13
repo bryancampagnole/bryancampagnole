@@ -39,6 +39,22 @@ Gosto de criar **produtos completos**, do banco de dados à experiência de quem
 - 📱 Interfaces responsivas, PWAs e experiências pensadas para quem usa no dia a dia.
 - 🤝 Gosto de conectar **tecnologia + produto + negócio**.
 
+### 🧩 Ecossistema
+
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#12345A','primaryTextColor':'#FFFFFF','primaryBorderColor':'#F97316','lineColor':'#F97316','fontFamily':'Fira Code, monospace'}}}%%
+flowchart LR
+    B(["🥸 Bryan"]) --> P{{"Prediax"}}
+    B --> O{{"Outros SaaS"}}
+    B --> W{{"Web"}}
+    P --> CX["🏢 Condoxx OS<br/><sub>gestão condominial</sub>"]
+    P --> CR["💚 Credoar<br/><sub>inteligência fiscal</sub>"]
+    P --> PG["📊 Prediax Gestão<br/><sub>gestão interna</sub>"]
+    O --> PC["🧱 Pacta Connect<br/><sub>obras e reformas</sub>"]
+    O --> JP["📈 JobProfit<br/><sub>margem de projetos</sub>"]
+    W --> WS["🌐 Sites para clientes<br/><sub>landing pages</sub>"]
+```
+
 ### 🚀 Projetos em destaque
 
 <table>
@@ -124,7 +140,9 @@ Gosto de criar **produtos completos**, do banco de dados à experiência de quem
 </div>
 
 <div align="center">
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=bryancampagnole&bg_color=0D1117&color=CBD5E1&line=F97316&point=FDBA74&area_color=F97316&area=true&hide_border=true&radius=12" alt="Gráfico de atividade recente no GitHub" />
+  <a href="https://github.com/bryancampagnole">
+    <img width="70%" src="https://streak-stats.demolab.com?user=bryancampagnole&locale=pt_BR&hide_border=true&background=0D1117&ring=F97316&fire=FB923C&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=F97316&sideLabels=CBD5E1&dates=94A3B8&stroke=1E293B" alt="Sequência de contribuições no GitHub" />
+  </a>
 </div>
 
 ### 🐍 A cobrinha das contribuições
