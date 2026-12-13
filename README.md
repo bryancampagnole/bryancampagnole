@@ -117,8 +117,8 @@ Gosto de criar **produtos completos**, do banco de dados à experiência de quem
 <p align="center"><sub>A maior parte do meu trabalho fica em repositórios privados. Estas métricas incluem tudo, geradas diariamente por GitHub Actions.</sub></p>
 
 <div align="center">
-  <img width="49%" src="https://raw.githubusercontent.com/bryancampagnole/bryancampagnole/metrics/metrics.base.svg" alt="Resumo das métricas do GitHub, incluindo repositórios privados" />
-  <img width="49%" src="https://raw.githubusercontent.com/bryancampagnole/bryancampagnole/metrics/metrics.languages.svg" alt="Linguagens mais usadas, incluindo repositórios privados" />
+  <img width="49%" src="https://raw.githubusercontent.com/bryancampagnole/bryancampagnole/metrics/stats.svg" alt="Estatísticas do GitHub, incluindo repositórios privados" />
+  <img width="49%" src="https://raw.githubusercontent.com/bryancampagnole/bryancampagnole/metrics/languages.svg" alt="Linguagens mais usadas, incluindo repositórios privados" />
 </div>
 
 <div align="center">
