@@ -39,22 +39,6 @@ Gosto de criar **produtos completos**, do banco de dados à experiência de quem
 - 📱 Interfaces responsivas, PWAs e experiências pensadas para quem usa no dia a dia.
 - 🤝 Gosto de conectar **tecnologia + produto + negócio**.
 
-### 🧩 Ecossistema
-
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#12345A','primaryTextColor':'#FFFFFF','primaryBorderColor':'#F97316','lineColor':'#F97316','fontFamily':'Fira Code, monospace'}}}%%
-flowchart LR
-    B(["🥸 Bryan"]) --> P{{"Prediax"}}
-    B --> O{{"Outros SaaS"}}
-    B --> W{{"Web"}}
-    P --> CX["🏢 Condoxx OS<br/><sub>gestão condominial</sub>"]
-    P --> CR["💚 Credoar<br/><sub>inteligência fiscal</sub>"]
-    P --> PG["📊 Prediax Gestão<br/><sub>gestão interna</sub>"]
-    O --> PC["🧱 Pacta Connect<br/><sub>obras e reformas</sub>"]
-    O --> JP["📈 JobProfit<br/><sub>margem de projetos</sub>"]
-    W --> WS["🌐 Sites para clientes<br/><sub>landing pages</sub>"]
-```
-
 ### 🚀 Projetos em destaque
 
 <table>
