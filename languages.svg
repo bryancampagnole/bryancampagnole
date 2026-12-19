@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" fill="none" role="img" aria-label="Linguagens mais usadas">
+  <style>
+    .t { font: 600 18px 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; fill: #F97316; }
+    .l { font: 400 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; fill: #CBD5E1; }
+    .v { font: 700 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; fill: #FFFFFF; }
+    .s { font: 400 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; fill: #94A3B8; }
+    .big { font: 800 26px 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; fill: #FFFFFF; }
+    .fade { opacity: 0; animation: in .6s ease-in-out forwards; }
+    @keyframes in { to { opacity: 1; } }
+    @keyframes grow { from { stroke-dashoffset: 251; } }
+  </style>
+  <rect x="0.5" y="0.5" rx="8" width="494" height="194" fill="#0D1117" stroke="#1E293B"/>
+  <text x="25" y="35" class="t">Linguagens mais usadas</text>
+  <mask id="m"><rect x="25" y="55" width="445" height="10" rx="5" fill="#fff"/></mask>
+  <g mask="url(#m)">
+    <rect x="25.00" y="55" width="405.21" height="10" fill="#3178c6"/>
+    <rect x="429.71" y="55" width="40.79" height="10" fill="#f1e05a"/>
+  </g>
+  <g class="fade" style="animation-delay:150ms" transform="translate(25,92)"><circle cx="5" cy="-4" r="5" fill="#3178c6"/><text x="16" y="0" class="l">TypeScript</text><text x="200" y="0" text-anchor="end" class="s">90.9%</text></g>
+  <g class="fade" style="animation-delay:270ms" transform="translate(255,92)"><circle cx="5" cy="-4" r="5" fill="#f1e05a"/><text x="16" y="0" class="l">JavaScript</text><text x="200" y="0" text-anchor="end" class="s">9.1%</text></g>
+</svg>
